@@ -158,8 +158,8 @@ assigning owners (per the team's planning email):
 | EDA Results | Derrick / Feifei | ✅ Complete |
 | Modeling | Sem | ✅ Notebook in repo |
 | Evaluation Metrics | Sem /Feifei  | ✅ Notebook in repo |
-| Presentation Slides | All | ⬜ Not started |
-| Final Report | All | ⬜ Not started |
+| Presentation Poster | All | ⬜ ✅ Complete |
+| Final Report | All | ⬜ ✅ Complete |
 
 > Draft notebooks, charts, and the CRISP-DM write-up for the Data Preparation, EDA,
 > Modeling, and Evaluation sections are already in the repo (`Data Prep - Derrick/`,
